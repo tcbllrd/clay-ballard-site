@@ -11,4 +11,4 @@ image: assets/img/swrpg-community.jpg
 ---
 I own and run a community of more than 10,000 members devoted to Fantasy Flight Games' Star Wars Roleplaying Game series. It's been a long lesson in moderation, community building and keeping a fandom kind.
 
-The same community helped my Star Wars board game, [Secret Palpatine](projects/secret-palpatine.html), take off.
+The same community helped my Star Wars board game, [Secret Palpatine](projects/secret-palpatine.html), take off, and is who I built my [Tabletop Simulator mods](projects/swrpg-tabletop-mods.html) for.

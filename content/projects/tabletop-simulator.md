@@ -20,4 +20,4 @@ As a contractor for [Berserk Games](https://www.berserk-games.com), I made offic
 ![Tiny Epic Defenders in Tabletop Simulator](assets/img/tts-tiny-epic-defenders.jpg)
 ![Tiny Epic Western in Tabletop Simulator](assets/img/tts-tiny-epic-western.jpg)
 
-Around the same time I designed [Secret Palpatine](projects/secret-palpatine.html), and I've run the [Star Wars RPG Community](projects/swrpg-community.html) since 2015.
+Around the same time I designed [Secret Palpatine](projects/secret-palpatine.html), and I've run the [Star Wars RPG Community](projects/swrpg-community.html) since 2015. Later I made my own [Star Wars RPG mods](projects/swrpg-tabletop-mods.html) for Tabletop Simulator.
