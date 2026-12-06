@@ -15,6 +15,6 @@ I lead communications for **[Inclusion International](https://inclusion-internat
 - Campaigns around the UN Conference of States Parties (COSP16, 17 and 18) and the Inclusion International World Congress
 - Field filming and storytelling in Kenya, the U.A.E. and Scotland
 - The annual report, the online learning platform and partnership content with organisations including the [IRC](https://www.rescue.org) and [Education Cannot Wait](https://www.educationcannotwait.org)
-- Working Group Member for Communications at [Bond](https://www.bond.org.uk), the UK network for international development organisations
+- Working Group Member for Communications at [Bond](projects/bond-working-group.html), the UK network for international development organisations
 
 Some of my field video and social work is in [Video and social content](projects/video-reel.html).

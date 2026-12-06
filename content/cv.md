@@ -5,7 +5,7 @@ intro: Manager, coordinator and communications professional with experience in h
 ## 2023–now · London, UK
 
 - **Communications Manager**, [Inclusion International](https://inclusion-international.org) ([more](projects/inclusion-international.html)). Global campaigns around the UN Conference of States Parties (COSP16–18), the World Congress, an online learning platform, the annual report, and field video in Kenya, the U.A.E. and Scotland.
-- **Working Group Member, Communications**, [Bond](https://www.bond.org.uk), the UK network for organisations working in international development
+- **Working Group Member, Communications**, [Bond](projects/bond-working-group.html), the UK network for organisations working in international development
 - **Co-founder and co-producer**, [Scrimmage!](projects/scrimmage.html)
 - **Creator and host**, [Keynote: A PowerPoint Comedy Night](projects/keynote.html)
 - **Co-founder and performer**, [Twelve People](projects/twelve-people.html) · **Performer**, [Fresh Wow Thank You](projects/fresh-wow-thank-you.html) ([The Free Association](https://www.thefreeassociation.co.uk))
