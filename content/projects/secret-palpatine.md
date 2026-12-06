@@ -11,4 +11,4 @@ poster: "115,000 downloads"
 ---
 I designed a Star Wars retheme of [Secret Hitler](https://www.secrethitler.com) (by Max Temkin, Mike Boxleiter and others). It took off: more than 115,000 downloads and over a million views on YouTube, including a game played by Achievement Hunter at Rooster Teeth.
 
-It grew out of the same fandom as my [Star Wars RPG Community](projects/swrpg-community.html).
+It grew out of the same fandom as my [Star Wars RPG Community](projects/swrpg-community.html). The same year I was making [Tabletop Simulator DLC](projects/tabletop-simulator.html) for Berserk Games.

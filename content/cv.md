@@ -37,7 +37,7 @@ intro: Manager, coordinator and communications professional with experience in h
 
 - **Membership and Administrative Associate**, [The Economic Club of Washington, D.C.](https://www.economicclub.org)
 - **Volunteer Editor**, International Affairs Forum, Center for International Affairs
-- **Digital Conversion Contractor**, [Berserk Games](https://www.berserk-games.com)
+- **Digital Conversion Contractor**, [Berserk Games](https://www.berserk-games.com) ([Tabletop Simulator DLC](projects/tabletop-simulator.html))
 - **Coding Intern**, [Global Terrorism Database](https://www.start.umd.edu/gtd/), START, University of Maryland
 - **Congressional Intern**, U.S. House of Representatives
 

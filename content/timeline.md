@@ -8,7 +8,7 @@
 - '19: Moved to London and started the [**Thank the Maker!**](projects/thank-the-maker.html) podcast
 - '18: Coordinated the [**Fulbright**](projects/fulbright-malaysia.html) programme across three states in Malaysia
 - '17: Awarded a [**Fulbright**](https://www.macee.org.my) grant to teach in a rural community in Perak, Malaysia
-- '16: Digitised board games for [**Berserk Games**](https://www.berserk-games.com) and improvised with WIT
+- '16: Digitised board games for [**Berserk Games**](projects/tabletop-simulator.html) and improvised with WIT
 - '15: Graduated from the [**University of North Carolina at Chapel Hill**](https://www.unc.edu) and started non-profit work at [**The Economic Club of Washington, D.C.**](https://www.economicclub.org)
 - '14: Researched global terrorism with [**START**](https://www.start.umd.edu) at the University of Maryland
 - '13: Interned on Capitol Hill
