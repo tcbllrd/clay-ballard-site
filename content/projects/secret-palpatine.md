@@ -9,4 +9,6 @@ image: assets/img/secret-palpatine.jpg
 links: Download the print-and-play PDF | https://drive.google.com/file/d/0By5cB4DeI1GQWGNhNkJDcnZoVXM/view?usp=sharing; Watch Rooster Teeth play it | https://www.youtube.com/watch?v=5QVfUFbtU84
 poster: "115,000 downloads"
 ---
-I designed a Star Wars retheme of Secret Hitler (by Max Temkin, Mike Boxleiter and others). It took off: more than 115,000 downloads and over a million views on YouTube, including a game played by Achievement Hunter at Rooster Teeth.
+I designed a Star Wars retheme of [Secret Hitler](https://www.secrethitler.com) (by Max Temkin, Mike Boxleiter and others). It took off: more than 115,000 downloads and over a million views on YouTube, including a game played by Achievement Hunter at Rooster Teeth.
+
+It grew out of the same fandom as my [Star Wars RPG Community](projects/swrpg-community.html).

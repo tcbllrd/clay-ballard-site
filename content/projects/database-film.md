@@ -14,3 +14,5 @@ I wrote, directed and produced **Database**, leading a crew of more than 30 and 
 - Best Drama, Euro Film Festival Geneva (2022)
 - Best Student Film, London International Monthly Film Festival (2023)
 - Official selections at Cambria Film Festival, London Lift-Off, Lift-Off Filmmaker Sessions at Pinewood Studios and KCLSU Film Fest
+
+I made it during my MA at [King's College London](https://www.kcl.ac.uk). More of my video work is in [Video and social content](projects/video-reel.html).

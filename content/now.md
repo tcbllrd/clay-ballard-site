@@ -1,4 +1,4 @@
-- **Communications Manager** at Inclusion International, a global network for the rights of people with intellectual disabilities.
-- **Performing** with Fresh Wow Thank You, The Free Association's organic house team, and with Twelve People.
-- **Producing** Scrimmage!, London's monthly head-to-head improv night, and Keynote, a PowerPoint comedy night.
-- **On camera** for Pubity's Try Each Other's series and The FAB4.
+- **Communications Manager** at [Inclusion International](projects/inclusion-international.html), a global network for the rights of people with intellectual disabilities.
+- **Performing** with [Fresh Wow Thank You](projects/fresh-wow-thank-you.html), [The Free Association](https://www.thefreeassociation.co.uk)'s organic house team, and with [Twelve People](projects/twelve-people.html).
+- **Producing** [Scrimmage!](projects/scrimmage.html), London's monthly head-to-head improv night, and [Keynote](projects/keynote.html), a PowerPoint comedy night.
+- **On camera** for Pubity's [Try Each Other's](projects/try-each-others.html) series and [The FAB4](projects/the-fab4.html).
