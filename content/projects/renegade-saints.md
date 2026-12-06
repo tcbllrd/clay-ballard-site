@@ -12,6 +12,6 @@ In Geneva I became one of the core performers and teachers of the **Renegade Sai
 
 - Co-facilitated, then led, four-week Intro to Improv courses
 - Ran Sunday drop-in sessions to bring newcomers into improv
-- Co-created **Primetime: The Improvised Sitcom**, a fully improvised one-hour sitcom format
+- Co-created [**Primetime: The Improvised Sitcom**](projects/primetime.html), a fully improvised one-hour sitcom format
 
 By day I was in communications at the [ICRC](projects/play-by-the-rules.html). When I moved back to London I kept going with [Twelve People](projects/twelve-people.html) and [Scrimmage!](projects/scrimmage.html)
