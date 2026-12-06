@@ -6,6 +6,7 @@ role: Creator and scripter
 category: games
 poster: 50,000+ subscribers
 summary: A scripted miniature creator and a curated asset library for playing Star Wars RPG campaigns in Tabletop Simulator.
+image: assets/img/swrpg-tabletop-mods.jpg
 links: Miniature Creator on Steam Workshop | https://steamcommunity.com/sharedfiles/filedetails/?id=2411209826; Star Wars RPG Assets on Steam Workshop | https://steamcommunity.com/sharedfiles/filedetails/?id=2264201035
 ---
 I build tools so people can play Star Wars roleplaying games online in [Tabletop Simulator](projects/tabletop-simulator.html). Between them, these two mods have more than 50,000 subscribers on the Steam Workshop.
