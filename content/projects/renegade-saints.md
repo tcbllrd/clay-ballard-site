@@ -6,6 +6,7 @@ role: Performer, host and teacher
 category: comedy
 summary: Geneva's long-running English-language short-form improv troupe.
 image: assets/img/renegade-saints.jpg
+poster: Improv in Geneva
 ---
 In Geneva I became one of the core performers and teachers of the **Renegade Saints**, a short-form troupe that has staged nearly 100 shows since 2014, mostly at Pickwick's to audiences of around 70.
 

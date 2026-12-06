@@ -6,6 +6,7 @@ role: English Teaching Assistant, then Programme Coordinator
 category: comms
 poster: 34 Fulbrighters, 3 states
 summary: Teaching, theatre and student filmmaking in rural Perak, then coordinating the national Fulbright programme.
+image: assets/img/fulbright-malaysia.jpg
 ---
 I spent a year as a Fulbright English Teaching Assistant at SMK Changkat Lada, a rural secondary school of about 700 students in Perak. I led the English theatre programme and ran after-school improv and video production.
 

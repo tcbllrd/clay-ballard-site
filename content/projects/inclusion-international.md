@@ -7,6 +7,7 @@ category: comms
 poster: 114 countries
 summary: Global campaigns, storytelling and field video for a disability-rights network of 200+ members in 114 countries.
 featured: true
+image: assets/img/inclusion-international.jpg
 ---
 I lead communications for **Inclusion International**, a global network of more than 200 member organisations in 114 countries working for the rights of people with intellectual disabilities and their families.
 

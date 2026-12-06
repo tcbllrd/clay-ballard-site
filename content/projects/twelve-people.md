@@ -6,5 +6,6 @@ role: Co-founder and performer
 category: comedy
 poster: 20+ shows
 summary: An independent Harold team playing across London, coached by Chris Gau and David Elms.
+image: assets/img/twelve-people.jpg
 ---
 I co-founded **Twelve People** in November 2024. We've played more than 20 shows across London, including a headline set at The Greenhouse at The Free Association, Thirsty, two shows at Camden Fringe, the Blanche Fan Favourites tournament, and nights run by Hoopla, Book Club and Pretty Little Improvisers. We also play every Scrimmage! show.

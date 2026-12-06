@@ -7,6 +7,7 @@ category: film
 summary: An award-winning short film made with a crew of more than 30 and a cast of 11.
 image: assets/img/short-film.jpg
 featured: true
+poster: Crew of 30+
 ---
 I wrote, directed and produced **Database**, leading a crew of more than 30 and a cast of 11, and taking on cinematography and editing.
 

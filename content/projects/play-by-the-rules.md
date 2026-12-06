@@ -7,6 +7,7 @@ category: comms
 poster: 143,618 viewers
 summary: A Webby Award-winning Twitch stream where top streamers played by the real rules of war.
 featured: true
+image: assets/img/play-by-the-rules.jpg
 ---
 For the **International Committee of the Red Cross**, I hosted a Twitch livestream in which five well-known streamers played Fortnite, Call of Duty: Warzone, PUBG, Escape from Tarkov and Rainbow Six Siege by the real rules of war.
 

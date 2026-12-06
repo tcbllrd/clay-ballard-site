@@ -23,10 +23,10 @@ Each save goes straight to GitHub, and GitHub Pages rebuilds the live site in a 
    - `title`, `role`, `summary` (one sentence for the card)
    - `date` as `YYYY-MM` (projects are sorted newest first) and `years` as you want it shown, like `2026–now`
    - `category`: one of `comedy`, `comms`, `film`, `games` (names are set in `content/site.json`, and you can add more there)
-   - `image` (optional): put a JPG in `assets/img/` and point to it. With no image, the card shows the `poster` text on a coloured tile
+   - `image` (optional): put a JPG in `assets/img/` and point to it. Landscape 16:9 pictures fit the cards best. The `poster` text sits on top of the picture in a dark label; with no image, it fills a coloured tile. `hide_image_on_page: true` shows the picture on the card only
    - `featured: true` puts it on the home page (the newest six featured projects show)
    - `links` (optional): `Label | https://...`, separated by `;`
-3. Write the story underneath in plain text. `**bold**`, `*italic*`, `[link](https://...)`, `- ` lists, `> ` quotes and `![alt text](assets/img/photo.jpg)` all work.
+3. Write the story underneath in plain text. `**bold**`, `*italic*`, `[link](https://...)`, `- ` lists, `> ` quotes and `![alt text](assets/img/photo.jpg)` all work. Put several pictures on back-to-back lines to show them side by side, and put a YouTube link on a line of its own to embed the video.
 4. Save it. On GitHub the site rebuilds by itself; on your own computer run `node build.js` to preview.
 
 Or ask Claude: "Add a project to my site about…" and it can do all of this for you.

@@ -53,8 +53,12 @@ function inline(s, root) {
 // subfolder (like username.github.io/repo/). "/assets/x.jpg" works too.
 const fix = (url, root) => (/^(https?:|mailto:|#|\/\/)/.test(url) ? url : root + String(url).replace(/^\/+/, ''));
 
+// A YouTube link on a line of its own becomes an embedded video.
+const YOUTUBE = /^https?:\/\/(?:www\.|m\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{11})\S*$/;
+
 function markdown(text, root = '') {
   const out = [];
+  let yt;
   const blocks = text.trim().split(/\r?\n\s*\r?\n/);
   for (const b of blocks) {
     const lines = b.split(/\r?\n/);
@@ -65,8 +69,12 @@ function markdown(text, root = '') {
       out.push('<ul>' + lines.map((l) => `<li>${inline(l.replace(/^\s*- /, ''), root)}</li>`).join('') + '</ul>');
     } else if (b.startsWith('> ')) {
       out.push(`<blockquote>${inline(lines.map((l) => l.replace(/^> ?/, '')).join(' '), root)}</blockquote>`);
-    } else if (/^!\[[^\]]*\]\([^)]+\)$/.test(b.trim())) {
-      out.push(`<figure>${inline(b.trim(), root)}</figure>`);
+    } else if ((yt = b.trim().match(YOUTUBE))) {
+      out.push(`<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${yt[1]}" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`);
+    } else if (lines.every((l) => /^!\[[^\]]*\]\([^)]+\)$/.test(l.trim()))) {
+      // One picture on its own, or several on consecutive lines shown side by side.
+      const imgs = lines.map((l) => inline(l.trim(), root));
+      out.push(imgs.length === 1 ? `<figure>${imgs[0]}</figure>` : `<figure class="gallery">${imgs.join('')}</figure>`);
     } else {
       out.push(`<p>${inline(lines.join(' '), root)}</p>`);
     }
@@ -159,8 +167,9 @@ ${body}
 }
 
 function card(p, root) {
+  // With a picture, the card text (poster) sits on top of it in a dark label.
   const pic = p.image
-    ? `<img src="${esc(fix(p.image, root))}" alt="" loading="lazy">`
+    ? `<img src="${esc(fix(p.image, root))}" alt="" loading="lazy">${p.poster ? `<span class="stat" aria-hidden="true">${esc(p.poster)}</span>` : ''}`
     : `<span class="poster" aria-hidden="true">${esc(p.poster || p.years)}</span>`;
   return `<a class="card cat-${esc(p.category)}" href="${root}projects/${p.slug}.html" data-cat="${esc(p.category)}">
   <div class="pic">${pic}</div>
@@ -186,7 +195,7 @@ function homePage() {
       <p class="btns"><a class="btn" href="cv.html">View my work</a><a class="btn alt" href="projects.html">View my projects</a></p>
       <p class="footnote">${esc(home.data.footnote)}</p>
     </div>
-    <figure class="photo"><img src="${esc(fix(site.photo, root))}" alt="Clay Ballard smiling in a red plaid jumper, autumn trees behind"></figure>
+    <figure class="photo"><img src="${esc(fix(site.photo, root))}" alt="Clay Ballard in a navy jumper, sitting against a golden yellow background"></figure>
   </div>
 </section>
 
@@ -261,7 +270,7 @@ function projectPage(p, i) {
     <h1>${esc(p.title)}</h1>
     <p class="lede">${esc(p.summary)}</p>
     <p class="role"><strong>My role:</strong> ${esc(p.role)}</p>
-    ${p.image ? `<figure class="lead-img"><img src="${esc(fix(p.image, root))}" alt=""></figure>` : ''}
+    ${p.image && p.hide_image_on_page !== true ? `<figure class="lead-img"><img src="${esc(fix(p.image, root))}" alt=""></figure>` : ''}
     <div class="prose">${markdown(p.body, root)}</div>
     ${p.links.length ? `<p class="btns">${p.links.map((l) => `<a class="btn" href="${esc(l.url)}" rel="noopener">${esc(l.label)} ↗</a>`).join('')}</p>` : ''}
     <nav class="pager" aria-label="More projects">

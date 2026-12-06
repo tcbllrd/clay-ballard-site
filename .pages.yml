@@ -54,10 +54,14 @@ content:
         label: Picture
         type: image
         description: Optional. A landscape photo works best.
+      - name: hide_image_on_page
+        label: Hide the picture on the project page
+        type: boolean
+        description: Tick to show the picture only on the card, not at the top of the project page.
       - name: poster
-        label: Card text (if no picture)
+        label: Card text
         type: string
-        description: A short stat or phrase shown on a coloured tile when there's no picture.
+        description: A short stat or phrase. It sits on top of the picture in a dark label, or fills a coloured tile when there's no picture.
       - name: links
         label: Buttons
         type: string
@@ -65,7 +69,7 @@ content:
       - name: body
         label: The story
         type: text
-        description: "Leave a blank line between paragraphs. **bold**, *italic*, [link text](https://...), lines starting with - for a list, > for a quote."
+        description: "Leave a blank line between paragraphs. **bold**, *italic*, [link text](https://...), lines starting with - for a list, > for a quote. A YouTube link on a line of its own becomes an embedded video. Pictures: ![description](assets/img/photo.jpg), and put several on back-to-back lines to show them side by side."
 
   - name: home
     label: Home page
