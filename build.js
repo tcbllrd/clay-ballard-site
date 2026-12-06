@@ -74,7 +74,9 @@ function markdown(text, root = '') {
     } else if (lines.every((l) => /^!\[[^\]]*\]\([^)]+\)$/.test(l.trim()))) {
       // One picture on its own, or several on consecutive lines shown side by side.
       const imgs = lines.map((l) => inline(l.trim(), root));
-      out.push(imgs.length === 1 ? `<figure>${imgs[0]}</figure>` : `<figure class="gallery">${imgs.join('')}</figure>`);
+      // Pictures from assets/img/laurels/ (festival laurels and the like) sit in a row at their own size.
+      const laurels = lines.every((l) => l.includes('/laurels/'));
+      out.push(laurels ? `<figure class="laurels">${imgs.join('')}</figure>` : imgs.length === 1 ? `<figure>${imgs[0]}</figure>` : `<figure class="gallery">${imgs.join('')}</figure>`);
     } else {
       out.push(`<p>${inline(lines.join(' '), root)}</p>`);
     }

@@ -1,5 +1,5 @@
 - '26: Joined [The Free Association](https://www.thefreeassociation.co.uk)'s organic house team, [Fresh Wow Thank You](projects/fresh-wow-thank-you.html), became a cast member on Pubity's [**Try Each Other's**](projects/try-each-others.html), co-created [**The FAB4**](projects/the-fab4.html) and launched [**Keynote**](projects/keynote.html), a PowerPoint comedy night
-- '25: Launched [**Scrimmage!**](projects/scrimmage.html), a monthly competitive improv night featuring London's best talent
+- '25: Launched [**Scrimmage!**](projects/scrimmage.html), a monthly competitive improv night featuring London's best talent ([scrimmageshow.com](https://scrimmageshow.com/))
 - '24: Travelled to Kenya, the U.A.E. and Scotland to document work for [**Inclusion International**](projects/inclusion-international.html) and formed [**Twelve People**](projects/twelve-people.html) improv
 - '23: Moved back to London to work for [**Inclusion International**](https://inclusion-international.org) as Communications Manager, and hosted the ICRC's Webby-winning [**Play by the Rules**](projects/play-by-the-rules.html) livestream
 - '22: Played with and taught for the [**Renegade Saints**](projects/renegade-saints.html), an English improv troupe based in Geneva, and co-created [**Primetime**](projects/primetime.html), an improvised sitcom
