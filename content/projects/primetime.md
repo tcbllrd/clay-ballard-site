@@ -10,7 +10,7 @@ image: assets/img/primetime.jpg
 hide_image_on_page: true
 links: Watch on YouTube | https://youtu.be/NYlW7adKFRk
 ---
-**Primetime** is a fully improvised, one-hour sitcom. I co-created the format with the [Renegade Saints](projects/renegade-saints.html), Geneva's English-language improv troupe. Each show builds a brand-new sitcom from scratch, with characters, running jokes and a story that pays off by the end of the episode.
+**Primetime** is a fully improvised, one-hour sitcom. I co-created the format with the [Renegade Saints](projects/renegade-saints.html), Geneva's English-language improv troupe.
 
 https://youtu.be/NYlW7adKFRk
 
