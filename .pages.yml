@@ -110,6 +110,21 @@ content:
       - name: intro
         label: Intro
         type: text
+      - name: focus
+        label: Focus areas (gold pills at the top)
+        type: string
+        list: true
+      - name: highlights
+        label: Highlights (number tiles at the top)
+        type: object
+        list: true
+        fields:
+          - name: number
+            label: Big number or phrase
+            type: string
+          - name: label
+            label: What it means
+            type: string
       - name: body
         label: CV
         type: text

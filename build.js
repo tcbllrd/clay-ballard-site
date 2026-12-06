@@ -286,14 +286,20 @@ function projectPage(p, i) {
 
 function cvPage() {
   const root = '';
+  const highlights = Array.isArray(cv.data.highlights) ? cv.data.highlights : [];
+  const focus = Array.isArray(cv.data.focus) ? cv.data.focus : [];
   const body = `
-<section class="band page-head">
-  <div class="wrap narrow">
+<section class="hero cv-hero">
+  <div class="wrap">
+    <p class="kicker">Curriculum vitae</p>
     <h1>${esc(cv.data.title)}</h1>
-    <p class="lede">${esc(cv.data.intro)}</p>
+    <p class="cv-intro">${esc(cv.data.intro)}</p>
+    ${focus.length ? `<ul class="focus" aria-label="What I focus on">${focus.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
+    ${highlights.length ? `<ul class="stats">${highlights.map((h) => `<li><strong>${esc(h.number)}</strong><span>${esc(h.label)}</span></li>`).join('')}</ul>` : ''}
+    <p class="btns"><a class="btn" href="projects.html">See my projects</a><a class="btn alt" href="#contact">Get in touch</a></p>
   </div>
 </section>
-<section class="band tight">
+<section class="band">
   <div class="wrap narrow prose cv">${markdown(cv.body, root)}</div>
 </section>`;
   return layout({ title: `CV · ${site.name}`, root, active: 'cv', body });

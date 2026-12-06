@@ -1,6 +1,22 @@
 ---
 title: My work
 intro: Manager, coordinator and communications professional with experience in humanitarian and development contexts. Relationship builder and expert at connecting global communities.
+highlights:
+  - number: 114 countries
+    label: in the global disability-rights network I lead communications for
+  - number: 21,000 staff
+    label: reached by my internal and change communications at the ICRC
+  - number: 143,618
+    label: live viewers for the ICRC's Webby-winning livestream I hosted
+  - number: 34 grantees
+    label: supported as Fulbright Programme Coordinator in Malaysia
+focus:
+  - Internal communications and knowledge management
+  - Leadership and change communications
+  - Global, cross-cultural coordination
+  - Content governance and workflow systems
+  - Multimedia and visual storytelling
+  - Project management
 ---
 ## 2023–now · London, UK
 
@@ -46,7 +62,43 @@ intro: Manager, coordinator and communications professional with experience in h
 - **MA Global Media Industries**, King's College London, 2020 (Distinction)
 - **BA Global Studies and Peace, War, and Defense**, minor in Public Policy, [University of North Carolina at Chapel Hill](https://www.unc.edu), 2015
 
-## Skills and languages
+## Skills
 
-- Internal, change and advocacy communications · video production (Premiere, DaVinci Resolve) · Adobe Creative Suite · Drupal and WordPress · Notion, Monday.com, Asana
-- Spanish (B1–B2) · French (A2–B1) · Malay (A2)
+### Communications and writing
+
+- Internal, leadership and change communications, including high-sensitivity and crisis communications during organisational transformation
+- Advocacy and campaign communications for global events (COSP, World Congress)
+- Writing for every audience: blogs, copywriting, policy, research, reports, speeches, leadership briefings and executive messaging
+- Cross-cultural communication, and adapting style and format to different audiences
+- Communications training and capacity building for field teams
+
+### Content and creative
+
+- Video production and editing (Premiere Pro, DaVinci Resolve), photography and field storytelling
+- Graphic design with Adobe Creative Suite (Photoshop, InDesign) and Canva: branding, logos, infographics, animated video and slide decks
+- On-camera presenting, hosting and live performance
+
+### Project and knowledge management
+
+- Content planning, workflow systems and intranet governance (content libraries, information architecture)
+- Project management, budgeting and scheduling, with Notion, Monday.com, Asana, Trello and Basecamp
+- Measuring success: engagement metrics, staff feedback and surveys, and adapting formats in response
+- Advanced Excel and data visualisation (Tableau)
+
+### Digital and community
+
+- CMS: Drupal, WordPress and Rhythmyx
+- Social media administration across LinkedIn, X, Facebook, Instagram, YouTube and TikTok
+- Online communities: Discord, Discourse and Jive
+- SEO and Google Analytics
+- Microsoft Office: PowerPoint, Word and Teams
+
+### Languages
+
+- English (native) · Spanish (B1–B2) · French (A2–B1, studying) · Malay (A2)
+
+### Certifications
+
+- Fundamentals of Media Relations, Muck Rack (2023)
+- Communicating for Influence and Impact, Institute of Internal Communication (2022)
+- Project Management Awareness, ICRC (2022)

@@ -159,3 +159,16 @@ h3 { font-size: 20px; }
 .prose figure.gallery img { aspect-ratio: auto; }
 .prose figure.laurels { display: flex; flex-wrap: wrap; gap: 18px 26px; align-items: center; }
 .prose figure.laurels img { width: auto; height: 84px; border-radius: 0; }
+
+/* CV page header */
+.cv-hero .wrap { position: relative; z-index: 1; }
+.cv-hero .kicker { margin: 0 0 10px; font-size: 14px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+.cv-hero h1 { margin-bottom: .3em; }
+.cv-intro { font-size: 19px; max-width: 62ch; color: #fbeeea; margin: 0 0 22px; }
+.focus { list-style: none; padding: 0; margin: 0 0 30px; display: flex; flex-wrap: wrap; gap: 8px; }
+.focus li { padding: 6px 14px; border-radius: 99px; border: 1px solid rgba(255, 226, 166, .55); color: #ffe2a6; font-size: 15px; font-weight: 500; }
+.stats { list-style: none; padding: 0; margin: 0 0 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+.stats li { background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .16); border-radius: 16px; padding: 18px 18px 16px; }
+.stats strong { display: block; font-size: clamp(26px, 2.6vw, 32px); font-weight: 800; line-height: 1.05; color: var(--gold); margin-bottom: 6px; }
+.stats span { display: block; font-size: 15px; line-height: 1.4; color: #fbeeea; }
+.prose.cv h3 { font-size: 17px; margin: 22px 0 6px; color: var(--maroon-ink); }
