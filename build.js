@@ -79,7 +79,7 @@ function markdown(text, root = '') {
 const site = JSON.parse(read('site.json'));
 // The GitHub Pages build sets SITE_URL to the live address, so link previews
 // and the feed point at wherever the site is actually published.
-if (process.env.SITE_URL) site.url = process.env.SITE_URL.replace(/\/+$/, '');
+if (process.env.SITE_URL) site.url = process.env.SITE_URL.replace(/\/+$/, '').replace(/^http:/, 'https:');
 const home = frontMatter(read('home.md'));
 const cv = frontMatter(read('cv.md'));
 const now = read('now.md');
