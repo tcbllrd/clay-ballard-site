@@ -1,0 +1,14 @@
+- '26: Joined The Free Association's organic house team, Fresh Wow Thank You, became a cast member on Pubity's **Try Each Other's**, co-created **The FAB4** and launched **Keynote**, a PowerPoint comedy night
+- '25: Launched **Scrimmage!**, a monthly competitive improv night featuring London's best talent
+- '24: Travelled to Kenya, the U.A.E. and Scotland to document work for **Inclusion International** and formed **Twelve People** improv
+- '23: Moved back to London to work for **Inclusion International** as Communications Manager, and hosted the ICRC's Webby-winning **Play by the Rules** livestream
+- '22: Played with and taught for the **Renegade Saints**, an English improv troupe based in Geneva
+- '21: Moved to Geneva to work as a Communications Officer at the **International Committee of the Red Cross**
+- '20: Earned my MA in Global Media Industries at **King's College London** (with distinction!) and directed an award-winning short film
+- '19: Moved to London and started the **Thank the Maker!** podcast
+- '18: Coordinated the **Fulbright** programme across three states in Malaysia
+- '17: Awarded a **Fulbright** grant to teach in a rural community in Perak, Malaysia
+- '16: Digitised board games for **Berserk Games** and improvised with WIT
+- '15: Graduated from the **University of North Carolina at Chapel Hill** and started non-profit work at **The Economic Club of Washington, D.C.**
+- '14: Researched global terrorism with **START** at the University of Maryland
+- '13: Interned on Capitol Hill

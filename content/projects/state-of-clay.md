@@ -1,0 +1,11 @@
+---
+title: State of Clay
+date: 2026-01
+years: 2026
+role: Writer
+category: comedy
+poster: Notes on improv
+summary: My Substack about improv, comedy and making things in London.
+links: Read State of Clay | https://clayballard.substack.com/
+---
+**State of Clay** is my blog about improv: what I'm learning, what I'm watching and what goes into making shows in London.

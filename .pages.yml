@@ -1,0 +1,162 @@
+# Pages CMS config: this decides what you can edit at app.pagescms.org
+# Every save commits to GitHub, and GitHub Pages rebuilds the site a minute or two later.
+
+media:
+  input: assets/img
+  output: assets/img
+
+content:
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/projects
+    filename: "{primary}.md"
+    exclude: [_template.md]
+    create:
+      label: Add a project
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: summary
+        label: Summary
+        type: text
+        description: One sentence for the project card.
+        required: true
+      - name: role
+        label: My role
+        type: string
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options:
+          values:
+            - { value: comedy, label: "Comedy & improv" }
+            - { value: comms, label: "Comms & humanitarian" }
+            - { value: film, label: "Film, video & audio" }
+            - { value: games, label: "Games & community" }
+      - name: date
+        label: Sort date
+        type: string
+        required: true
+        description: Year and month it started, like 2026-03. Projects are listed newest first.
+      - name: years
+        label: Years shown
+        type: string
+        description: How the dates appear on the card, like 2025–now.
+      - name: featured
+        label: Show on the home page
+        type: boolean
+        description: The newest six featured projects appear on the home page.
+      - name: image
+        label: Picture
+        type: image
+        description: Optional. A landscape photo works best.
+      - name: poster
+        label: Card text (if no picture)
+        type: string
+        description: A short stat or phrase shown on a coloured tile when there's no picture.
+      - name: links
+        label: Buttons
+        type: string
+        description: "Optional. Label | link, separated by ; e.g. Watch it | https://youtube.com/...; Tickets | https://..."
+      - name: body
+        label: The story
+        type: text
+        description: "Leave a blank line between paragraphs. **bold**, *italic*, [link text](https://...), lines starting with - for a list, > for a quote."
+
+  - name: home
+    label: Home page
+    type: file
+    path: content/home.md
+    fields:
+      - name: greeting
+        label: Greeting
+        type: string
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: footnote
+        label: Footnote
+        type: string
+      - name: body
+        label: Intro
+        type: text
+
+  - name: now
+    label: What I'm up to now
+    type: file
+    path: content/now.md
+
+  - name: timeline
+    label: Year by year
+    type: file
+    path: content/timeline.md
+
+  - name: cv
+    label: CV page
+    type: file
+    path: content/cv.md
+    fields:
+      - name: title
+        label: Page heading
+        type: string
+      - name: intro
+        label: Intro
+        type: text
+      - name: body
+        label: CV
+        type: text
+        description: "Use ## for each period heading, then one line per role starting with -"
+
+  - name: settings
+    label: Site settings
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: name
+        label: Name
+        type: string
+      - name: url
+        label: Web address
+        type: string
+        description: Used for link previews if the site isn't built on GitHub Pages.
+      - name: description
+        label: Description for search engines
+        type: text
+      - name: email
+        label: Email
+        type: string
+      - name: photo
+        label: Photo
+        type: image
+      - name: links
+        label: Social links
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Label
+            type: string
+          - name: url
+            label: Link
+            type: string
+      - name: categories
+        label: Project category names
+        type: object
+        fields:
+          - name: comedy
+            label: comedy
+            type: string
+          - name: comms
+            label: comms
+            type: string
+          - name: film
+            label: film
+            type: string
+          - name: games
+            label: games
+            type: string
