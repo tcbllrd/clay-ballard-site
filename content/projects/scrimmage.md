@@ -7,7 +7,7 @@ category: comedy
 summary: London's head-to-head improv comedy night, where teams battle it out for the audience's votes.
 image: assets/img/scrimmage-banner.jpg
 featured: true
-poster: "14 shows, 500 tickets"
+poster: "Monthly shows, 500+ tickets sold"
 links: Follow @scrimmageimprov | https://www.instagram.com/scrimmageimprov/; Scrimmage! at The Free Association | https://www.thefreeassociation.co.uk/improv-comedy-shows/whats-on/scrimmage-improv-fight-night
 ---
 **Scrimmage!** is a fast-paced battle of long-form improv where comedy teams go head-to-head for your votes. I co-founded it with Fred Newnes (we also made [The FAB4](projects/the-fab4.html) together) in April 2025, and we run it monthly, mostly at The Landor in Clapham North.
