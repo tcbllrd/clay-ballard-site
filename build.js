@@ -117,6 +117,9 @@ const projects = fs
 
 // ---------- templates ----------
 
+// Changes whenever style.css changes, so browsers fetch the new styles straight away.
+const CSS_VERSION = require('crypto').createHash('md5').update(fs.readFileSync(path.join(ROOT, 'assets', 'style.css'))).digest('hex').slice(0, 8);
+
 const catName = (c) => site.categories[c] || c;
 
 function layout({ title, description, root, active, body }) {
@@ -140,7 +143,7 @@ function layout({ title, description, root, active, body }) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${root}assets/style.css">
+<link rel="stylesheet" href="${root}assets/style.css?v=${CSS_VERSION}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
