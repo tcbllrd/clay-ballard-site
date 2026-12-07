@@ -5,10 +5,18 @@
   "email": "tcbllrd@gmail.com",
   "photo": "assets/img/clay-2026.jpg",
   "links": [
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/clay-ballard/" },
-    { "label": "Instagram", "url": "https://www.instagram.com/clayballardo/" },
-    { "label": "Substack", "url": "https://clayballard.substack.com/" },
-    { "label": "Twitter", "url": "https://twitter.com/clayballardo" }
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/clay-ballard/"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/clayballardo/"
+    },
+    {
+      "label": "Substack",
+      "url": "https://clayballard.substack.com/"
+    }
   ],
   "categories": {
     "comedy": "Comedy & improv",
