@@ -172,3 +172,7 @@ h3 { font-size: 20px; }
 .stats strong { display: block; font-size: clamp(26px, 2.6vw, 32px); font-weight: 800; line-height: 1.05; color: var(--gold); margin-bottom: 6px; }
 .stats span { display: block; font-size: 15px; line-height: 1.4; color: #fbeeea; }
 .prose.cv h3 { font-size: 17px; margin: 22px 0 6px; color: var(--maroon-ink); }
+
+/* Links on dark bands (home hero, CV header) */
+.hero .intro a, .cv-hero .cv-intro a { color: #ffe2a6; text-decoration-color: rgba(255, 226, 166, .6); text-decoration-thickness: 2px; }
+.hero .intro a:hover, .cv-hero .cv-intro a:hover { color: #fff; text-decoration-color: #fff; }
